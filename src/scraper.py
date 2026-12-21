@@ -10,6 +10,7 @@ attempted via known CDN patterns used by the platform.
 from __future__ import annotations
 
 import json
+import unicodedata
 import re
 import time
 from dataclasses import asdict, dataclass, field
@@ -300,25 +301,163 @@ def scrape_all_channels(session: requests.Session | None = None) -> list[Channel
     return channels
 
 
+
+def normalize_name(name: str) -> str:
+    """Normalize channel name for fuzzy matching."""
+    s = unicodedata.normalize("NFKD", name or "")
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = s.upper()
+    s = re.sub(r"[^A-Z0-9]+", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    # drop common quality suffixes
+    s = re.sub(r"\b(HD|SD|FHD|4K|1080P|720P|480P)\b", "", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def parse_public_m3u(text: str) -> list[dict]:
+    """Parse a simple extended M3U into {name, logo, group, url}."""
+    items: list[dict] = []
+    name, logo, group = "", "", "Geral"
+    for line in text.splitlines():
+        line = line.strip()
+        if line.startswith("#EXTINF"):
+            logo_m = re.search(r'tvg-logo="([^"]*)"', line)
+            group_m = re.search(r'group-title="([^"]*)"', line)
+            logo = logo_m.group(1) if logo_m else ""
+            group = (group_m.group(1).split(";")[0] if group_m else "Geral") or "Geral"
+            # name after last comma
+            if "," in line:
+                name = line.split(",", 1)[1].strip()
+            else:
+                name = ""
+        elif line and not line.startswith("#"):
+            if name:
+                items.append(
+                    {
+                        "name": name,
+                        "logo": logo,
+                        "group": group,
+                        "url": line,
+                        "norm": normalize_name(name),
+                    }
+                )
+            name, logo, group = "", "", "Geral"
+    return items
+
+
+def load_public_brazil_streams(session: requests.Session | None = None) -> list[dict]:
+    """Load public Brazil playlists used to fill missing streams."""
+    sess = session or _session()
+    urls = [
+        "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u",
+    ]
+    all_items: list[dict] = []
+    seen_urls: set[str] = set()
+    for u in urls:
+        try:
+            r = sess.get(u, timeout=30)
+            if r.status_code != 200:
+                continue
+            for it in parse_public_m3u(r.text):
+                if it["url"] in seen_urls:
+                    continue
+                seen_urls.add(it["url"])
+                all_items.append(it)
+        except requests.RequestException:
+            continue
+    return all_items
+
+
+def match_public_stream(channel: Channel, public: list[dict]) -> dict | None:
+    """Best public stream match for a catalog channel name."""
+    norm = normalize_name(channel.name)
+    if not norm:
+        return None
+    # exact
+    for it in public:
+        if it["norm"] == norm:
+            return it
+    # contains either way (avoid very short names)
+    if len(norm) >= 5:
+        for it in public:
+            if norm in it["norm"] or it["norm"] in norm:
+                return it
+    # token overlap
+    tokens = set(norm.split())
+    best = None
+    best_score = 0
+    for it in public:
+        t2 = set(it["norm"].split())
+        if not tokens or not t2:
+            continue
+        score = len(tokens & t2)
+        if score >= 2 and score > best_score:
+            best_score = score
+            best = it
+    return best
+
+
 def resolve_streams(
     channels: list[Channel],
     session: requests.Session | None = None,
-    max_workers_serial_delay: float = 0.15,
+    max_workers_serial_delay: float = 0.12,
+    keep_unverified: bool = True,
+    use_public_fallback: bool = True,
 ) -> list[Channel]:
-    """Try stream candidates for each channel and set stream_url / active."""
+    """
+    Resolve stream URLs:
+    1) Try site CDN candidates and validate.
+    2) Match public Brazil IPTV lists by channel name.
+    3) If keep_unverified, still keep first CDN candidate so M3U is not empty.
+    """
     sess = session or _session()
+    public = load_public_brazil_streams(sess) if use_public_fallback else []
+    print(f"    Public BR streams loaded: {len(public)}")
+
     for ch in channels:
-        candidates = guess_stream_urls(ch)
         found = ""
-        for url in candidates:
-            if check_stream(url, sess):
-                found = url
-                break
-            time.sleep(max_workers_serial_delay)
+        verified = False
+        source = ""
+
+        # 1) public name match first (reliable open streams)
+        if public:
+            hit = match_public_stream(ch, public)
+            if hit:
+                found = hit["url"]
+                source = "iptv-org"
+                verified = True
+                if not ch.logo and hit.get("logo"):
+                    ch.logo = hit["logo"]
+                if hit.get("group") and (not ch.category or ch.category == "Geral"):
+                    ch.category = hit["group"].split(";")[0].strip() or "Geral"
+
+        # 2) site CDN — only probe when no public match
+        candidates = guess_stream_urls(ch)
+        if not found:
+            if keep_unverified:
+                # do not hammer CDN; keep first guess
+                found = candidates[0] if candidates else ""
+                verified = False
+                source = "brasilaovivo-cdn-guess"
+            else:
+                for url in candidates:
+                    if check_stream(url, sess):
+                        found = url
+                        verified = True
+                        source = "brasilaovivo-cdn"
+                        break
+                    time.sleep(max_workers_serial_delay)
+
         ch.stream_url = found
-        ch.active = bool(found)
+        # iptv-org matches count as active; CDN guesses stay inactive but keep URL
+        ch.active = bool(found) and (source.startswith("iptv-org") or verified)
         ch.last_checked = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        setattr(ch, "stream_source", source)
+
     return channels
+
 
 
 def merge_with_history(

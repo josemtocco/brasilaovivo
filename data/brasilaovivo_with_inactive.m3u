@@ -1,2 +1,256 @@
 #EXTM3U
 #PLAYLIST:BrasilAoVivo (grace)
+#EXTINF:-1 tvg-name="Geekdot" tvg-logo="https://cdn.technettv.com/channel/24746/logo_256_1713194298.png" group-title="Animation",Geekdot
+https://stream.ichibantv.com:3764/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="KURIAKOS KIDS" tvg-logo="https://cdn.technettv.com/channel/13833/logo_256_1684134378.png" group-title="Animation",KURIAKOS KIDS
+https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="RETRÔ CARTOON" tvg-logo="https://cdn.technettv.com/channel/14295/logo_256_1684138541.png" group-title="Classic",RETRÔ CARTOON
+https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8
+#EXTINF:-1 tvg-name="Central TV" tvg-logo="https://cdn.technettv.com/channel/11439/logo_256_1684130431.png" group-title="Comedy",Central TV
+https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
+#EXTINF:-1 tvg-name="BEM MAIS TV" tvg-logo="https://cdn.technettv.com/channel/30241/logo_256.png" group-title="Culture",BEM MAIS TV
+https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
+#EXTINF:-1 tvg-name="Tv Kids Mais" tvg-logo="https://cdn.technettv.com/channel/30997/logo_256.jpeg" group-title="Culture",Tv Kids Mais
+https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Life América" tvg-logo="https://cdn.technettv.com/channel/11705/logo_256.jpeg" group-title="Culture",TV Life América
+https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
+#EXTINF:-1 tvg-name="TV Channel Network" tvg-logo="https://cdn.technettv.com/channel/11355/logo_256.jpg" group-title="Documentary",TV Channel Network
+https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
+#EXTINF:-1 tvg-name="CANAL TV RIO" tvg-logo="https://cdn.technettv.com/channel/13784/logo_256_1683873725.png" group-title="Entertainment",CANAL TV RIO
+https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
+#EXTINF:-1 tvg-name="MaisUm" tvg-logo="https://cdn.technettv.com/channel/24753/logo_256_1713194412.jpeg" group-title="Entertainment",MaisUm
+https://stream.ichibansys.com:3230/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="RS TV" tvg-logo="https://cdn.technettv.com/channel/29268/logo_256_1731613016.png" group-title="Entertainment",RS TV
+https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
+#EXTINF:-1 tvg-name="UMA TV" tvg-logo="https://cdn.technettv.com/channel/31242/logo_256.webp" group-title="Entertainment",UMA TV
+https://umatv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="VRT CHANNEL" tvg-logo="https://cdn.technettv.com/channel/13917/logo_256_1683872321.png" group-title="Entertainment",VRT CHANNEL
+https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8
+#EXTINF:-1 tvg-name="Adesso TV" tvg-logo="https://cdn.technettv.com/channel/11565/logo_256_1683871183.png" group-title="General",Adesso TV
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal Ricos" tvg-logo="https://cdn.technettv.com/channel/23640/logo_256_1710314592.png" group-title="General",Canal Ricos
+https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8
+#EXTINF:-1 tvg-name="Com Brasil" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/11425/thumb_Group_56.png" group-title="General",Com Brasil
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
+#EXTINF:-1 tvg-name="PRIMER TV" tvg-logo="https://cdn.technettv.com/channel/12986/logo_256_1684136404.png" group-title="General",PRIMER TV
+http://200.194.238.229:8383/live/primer/playlist.m3u8
+#EXTINF:-1 tvg-name="RECORD" tvg-logo="https://cdn.technettv.com/channel/26860/logo_256_1719411404.png" group-title="General",RECORD
+http://170.84.165.204/Record_HD/index.m3u8
+#EXTINF:-1 tvg-name="REDE BRASIL DE TELEVISÃO" tvg-logo="https://cdn.technettv.com/channel/11607/logo_256_1684137334.png" group-title="General",REDE BRASIL DE TELEVISÃO
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="REDE SDP TV" tvg-logo="https://cdn.technettv.com/channel/12776/logo_256.jpg" group-title="General",REDE SDP TV
+https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="REDE SPTV" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/12454/thumb_image_2021-12-27_17-57-24.png" group-title="General",REDE SPTV
+https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
+#EXTINF:-1 tvg-name="REDE TV" tvg-logo="https://cdn.technettv.com/channel/26867/logo_256_1719411556.png" group-title="General",REDE TV
+https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="REDE TV MAIS" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/13756/thumb_REDE_TV_MAIS.png" group-title="General",REDE TV MAIS
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
+#EXTINF:-1 tvg-name="SUPREME MASTER TV" tvg-logo="https://cdn.technettv.com/channel/14134/logo_256_1684135460.png" group-title="General",SUPREME MASTER TV
+https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="TELA BRASIL TV" tvg-logo="https://cdn.technettv.com/channel/26545/logo_256_1717513213.jpg" group-title="General",TELA BRASIL TV
+https://play.mbcbrasil.tv.br/playlist.m3u8
+#EXTINF:-1 tvg-name="TV CATVE" tvg-logo="https://cdn.technettv.com/channel/13245/logo_256_1684133792.png" group-title="General",TV CATVE
+https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Cidade Brasil" tvg-logo="https://cdn.technettv.com/channel/29303/logo_256_1731943025.png" group-title="General",TV Cidade Brasil
+https://play.mbcbrasil.tv.br/playlist.m3u8
+#EXTINF:-1 tvg-name="TV LITORAL RN" tvg-logo="https://cdn.technettv.com/channel/28757/logo_256_1731005149.png" group-title="General",TV LITORAL RN
+https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8
+#EXTINF:-1 tvg-name="TV PORTAL FALA LITORAL" tvg-logo="https://cdn.technettv.com/channel/13805/logo_256_1683892110.png" group-title="General",TV PORTAL FALA LITORAL
+https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
+#EXTINF:-1 tvg-name="W1 Web TV" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/15296/thumb_W1_Web_TV.jpeg" group-title="General",W1 Web TV
+https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
+#EXTINF:-1 tvg-name="ASSIM É PORTUGAL TV" tvg-logo="https://cdn.technettv.com/channel/12153/logo_256_1683872503.png" group-title="Geral",ASSIM É PORTUGAL TV
+https://alanza.iptv2022.com/ASSIM_E_PORTUGAL_TV/index.m3u8
+#EXTINF:-1 tvg-name="AtitudeNew" tvg-logo="https://cdn.technettv.com/channel/24816/logo_256_1713960741.jpeg" group-title="Geral",AtitudeNew
+https://alanza.iptv2022.com/ATITUDENEW/index.m3u8
+#EXTINF:-1 tvg-name="Auge TV" tvg-logo="https://cdn.technettv.com/channel/24928/logo_256_1714756352.png" group-title="Geral",Auge TV
+https://alanza.iptv2022.com/AUGE_TV/index.m3u8
+#EXTINF:-1 tvg-name="AWTV" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/12426/thumb_image_2021-12-24_13-41-21.png" group-title="Geral",AWTV
+https://alanza.iptv2022.com/AWTV/index.m3u8
+#EXTINF:-1 tvg-name="BLITS TV" tvg-logo="https://cdn.technettv.com/channel/11747/logo_256_1683873009.png" group-title="Geral",BLITS TV
+https://alanza.iptv2022.com/BLITS_TV/index.m3u8
+#EXTINF:-1 tvg-name="BRAZI TV" tvg-logo="https://cdn.technettv.com/channel/13896/logo_256_1683873141.png" group-title="Geral",BRAZI TV
+https://alanza.iptv2022.com/BRAZI_TV/index.m3u8
+#EXTINF:-1 tvg-name="BS-TV Online" tvg-logo="https://cdn.technettv.com/channel/28995/logo_256_1729865032.png" group-title="Geral",BS-TV Online
+https://alanza.iptv2022.com/BS_TV_ONLINE/index.m3u8
+#EXTINF:-1 tvg-name="BSTV" tvg-logo="https://cdn.technettv.com/channel/31228/logo_256.png" group-title="Geral",BSTV
+https://alanza.iptv2022.com/BSTV/index.m3u8
+#EXTINF:-1 tvg-name="CANAL DEZ Fernandópolis" tvg-logo="https://cdn.technettv.com/channel/12052/logo_256_1683873660.png" group-title="Geral",CANAL DEZ Fernandópolis
+https://alanza.iptv2022.com/CANAL_DEZ_FERNANDOPOLIS/index.m3u8
+#EXTINF:-1 tvg-name="CARAVANA PLAY" tvg-logo="https://cdn.technettv.com/channel/15730/logo_256_1722534191.jpg" group-title="Geral",CARAVANA PLAY
+https://alanza.iptv2022.com/CARAVANA_PLAY/index.m3u8
+#EXTINF:-1 tvg-name="CRISTO VIVE" tvg-logo="https://cdn.technettv.com/channel/12937/logo_256_1684130878.png" group-title="Geral",CRISTO VIVE
+https://alanza.iptv2022.com/CRISTO_VIVE/index.m3u8
+#EXTINF:-1 tvg-name="D+ TV" tvg-logo="https://cdn.technettv.com/channel/11845/logo_256_1684131330.png" group-title="Geral",D+ TV
+https://alanza.iptv2022.com/D_TV/index.m3u8
+#EXTINF:-1 tvg-name="Diário do Sertão" tvg-logo="https://cdn.technettv.com/channel/11957/logo_256_1684131510.png" group-title="Geral",Diário do Sertão
+https://alanza.iptv2022.com/DIARIO_DO_SERTAO/index.m3u8
+#EXTINF:-1 tvg-name="KK TV" tvg-logo="https://cdn.technettv.com/channel/14596/logo_256_1684134314.png" group-title="Geral",KK TV
+https://alanza.iptv2022.com/KK_TV/index.m3u8
+#EXTINF:-1 tvg-name="KURIAKOS CINE" tvg-logo="https://cdn.technettv.com/channel/14589/logo_256_1684134363.png" group-title="Geral",KURIAKOS CINE
+https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="KURIAKOS MUSIC" tvg-logo="https://cdn.technettv.com/channel/13861/logo_256_1684134395.png" group-title="Geral",KURIAKOS MUSIC
+https://alanza.iptv2022.com/KURIAKOS_MUSIC/index.m3u8
+#EXTINF:-1 tvg-name="KURIAKOS TV" tvg-logo="https://cdn.technettv.com/channel/13840/logo_256_1684134409.png" group-title="Geral",KURIAKOS TV
+https://alanza.iptv2022.com/KURIAKOS_TV/index.m3u8
+#EXTINF:-1 tvg-name="Lucas Tv" tvg-logo="https://cdn.technettv.com/channel/24501/logo_256_1711642535.jpg" group-title="Geral",Lucas Tv
+https://alanza.iptv2022.com/LUCAS_TV/index.m3u8
+#EXTINF:-1 tvg-name="MANÁ IGREJA ONLINE" tvg-logo="https://cdn.technettv.com/channel/14603/logo_256_1684135600.png" group-title="Geral",MANÁ IGREJA ONLINE
+https://alanza.iptv2022.com/MANA_IGREJA_ONLINE/index.m3u8
+#EXTINF:-1 tvg-name="MASPER TV" tvg-logo="https://cdn.technettv.com/channel/33139/logo_256.png" group-title="Geral",MASPER TV
+https://alanza.iptv2022.com/MASPER_TV/index.m3u8
+#EXTINF:-1 tvg-name="MJR TV" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/14372/thumb_image_2022-06-27_15-13-34.png" group-title="Geral",MJR TV
+https://alanza.iptv2022.com/MJR_TV/index.m3u8
+#EXTINF:-1 tvg-name="NGT SP" tvg-logo="https://cdn.technettv.com/channel/13910/logo_256_1684135944.png" group-title="Geral",NGT SP
+https://alanza.iptv2022.com/NGT_SP/index.m3u8
+#EXTINF:-1 tvg-name="Nova TVI" tvg-logo="https://cdn.technettv.com/channel/29121/logo_256_1730816503.jpg" group-title="Geral",Nova TVI
+https://alanza.iptv2022.com/NOVA_TVI/index.m3u8
+#EXTINF:-1 tvg-name="NSPORTS" tvg-logo="https://cdn.technettv.com/channel/34532/logo_256.png" group-title="Geral",NSPORTS
+https://alanza.iptv2022.com/NSPORTS/index.m3u8
+#EXTINF:-1 tvg-name="NZ TV" tvg-logo="https://cdn.technettv.com/channel/31032/logo_256.jpeg" group-title="Geral",NZ TV
+https://alanza.iptv2022.com/NZ_TV/index.m3u8
+#EXTINF:-1 tvg-name="Play TV Horse" tvg-logo="https://cdn.technettv.com/channel/31004/logo_256.png" group-title="Geral",Play TV Horse
+https://isaocorp.cloudecast.com/playtv/index.m3u8
+#EXTINF:-1 tvg-name="PLAYTV" tvg-logo="https://cdn.technettv.com/channel/26783/logo_256_1718718373.png" group-title="Geral",PLAYTV
+https://alanza.iptv2022.com/PLAY_TV/index.m3u8
+#EXTINF:-1 tvg-name="Polidoro TV" tvg-logo="https://cdn.technettv.com/channel/11383/logo_256.jpg" group-title="Geral",Polidoro TV
+https://alanza.iptv2022.com/POLIDORO_TV/index.m3u8
+#EXTINF:-1 tvg-name="PoopTV" tvg-logo="https://cdn.technettv.com/channel/24732/logo_256_1718899121.webp" group-title="Geral",PoopTV
+https://alanza.iptv2022.com/POOPTV/index.m3u8
+#EXTINF:-1 tvg-name="QTAL CHANNEL" tvg-logo="https://cdn.technettv.com/channel/11733/logo_256_1684136773.png" group-title="Geral",QTAL CHANNEL
+https://alanza.iptv2022.com/QTAL_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-name="Rede Evangelizar" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/11362/thumb_Rede_Evangelizar_new.png" group-title="Geral",Rede Evangelizar
+https://alanza.iptv2022.com/REDE_EVANGELIZAR/index.m3u8
+#EXTINF:-1 tvg-name="Rede Metrópole" tvg-logo="https://cdn.technettv.com/channel/11418/logo_256_1684140422.png" group-title="Geral",Rede Metrópole
+https://alanza.iptv2022.com/REDE_METROPOLE/index.m3u8
+#EXTINF:-1 tvg-name="REDE QDM" tvg-logo="https://cdn.technettv.com/channel/11740/logo_256_1684140385.png" group-title="Geral",REDE QDM
+https://alanza.iptv2022.com/REDE_QDM/index.m3u8
+#EXTINF:-1 tvg-name="REDE SIM" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/11656/thumb_redesim.jpeg" group-title="Geral",REDE SIM
+https://alanza.iptv2022.com/REDE_SIM/index.m3u8
+#EXTINF:-1 tvg-name="REVIVA TV" tvg-logo="https://cdn.technettv.com/channel/26538/logo_256_1717512414.png" group-title="Geral",REVIVA TV
+https://alanza.iptv2022.com/REVIVA_TV/index.m3u8
+#EXTINF:-1 tvg-name="RS NEWS" tvg-logo="https://cdn.technettv.com/channel/29261/logo_256_1731609884.png" group-title="Geral",RS NEWS
+https://alanza.iptv2022.com/RS_NEWS/index.m3u8
+#EXTINF:-1 tvg-name="RS NEWS SPORTS 2" tvg-logo="https://cdn.technettv.com/channel/12258/logo_256_1728335656.png" group-title="Geral",RS NEWS SPORTS 2
+https://alanza.iptv2022.com/RS_NEWS_SPORTS_2/index.m3u8
+#EXTINF:-1 tvg-name="RS NEWS SPORTS 3" tvg-logo="https://cdn.technettv.com/channel/13504/logo_256_1728335692.png" group-title="Geral",RS NEWS SPORTS 3
+https://alanza.iptv2022.com/RS_NEWS_SPORTS_3/index.m3u8
+#EXTINF:-1 tvg-name="RS NEWS SPORTS 4" tvg-logo="https://cdn.technettv.com/channel/13567/logo_256_1728335621.png" group-title="Geral",RS NEWS SPORTS 4
+https://alanza.iptv2022.com/RS_NEWS_SPORTS_4/index.m3u8
+#EXTINF:-1 tvg-name="RS NEWS SPORTS 5" tvg-logo="https://cdn.technettv.com/channel/13574/logo_256_1728335565.png" group-title="Geral",RS NEWS SPORTS 5
+https://alanza.iptv2022.com/RS_NEWS_SPORTS_5/index.m3u8
+#EXTINF:-1 tvg-name="RS PLAY" tvg-logo="https://cdn.technettv.com/channel/33167/logo_256.png" group-title="Geral",RS PLAY
+https://alanza.iptv2022.com/RS_PLAY/index.m3u8
+#EXTINF:-1 tvg-name="SEMEAR TV" tvg-logo="https://cdn.technettv.com/channel/13119/logo_256_1684135583.png" group-title="Geral",SEMEAR TV
+https://alanza.iptv2022.com/SEMEAR_TV/index.m3u8
+#EXTINF:-1 tvg-name="Sophia TV" tvg-logo="https://cdn.technettv.com/channel/17445/logo_256_1685691063.png" group-title="Geral",Sophia TV
+https://alanza.iptv2022.com/SOPHIA_TV_PT/index.m3u8
+#EXTINF:-1 tvg-name="SÉRIES CLASSIC" tvg-logo="https://cdn.technettv.com/channel/19636/logo_256_1696511670.png" group-title="Geral",SÉRIES CLASSIC
+https://alanza.iptv2022.com/SRIES_CLASSIC/index.m3u8
+#EXTINF:-1 tvg-name="TV 100% CAIPIRA" tvg-logo="https://cdn.technettv.com/channel/26818/logo_256_1719432012.png" group-title="Geral",TV 100% CAIPIRA
+https://alanza.iptv2022.com/TV_100_CAIPIRA/index.m3u8
+#EXTINF:-1 tvg-name="TV Alagoinha" tvg-logo="https://cdn.technettv.com/channel/28743/logo_256_1728397412.jpeg" group-title="Geral",TV Alagoinha
+https://alanza.iptv2022.com/TV_ALAGOINHA/index.m3u8
+#EXTINF:-1 tvg-name="TV APÓSTOLOS" tvg-logo="https://cdn.technettv.com/channel/19405/logo_256_1695137911.jpg" group-title="Geral",TV APÓSTOLOS
+https://alanza.iptv2022.com/TV_APSTOLOS/index.m3u8
+#EXTINF:-1 tvg-name="TV AVIVANDO NAÇÕES" tvg-logo="https://cdn.technettv.com/channel/11859/logo_256_1685931006.png" group-title="Geral",TV AVIVANDO NAÇÕES
+https://alanza.iptv2022.com/TV_AVIVANDO_NACOES/index.m3u8
+#EXTINF:-1 tvg-name="TV BELTRÃO" tvg-logo="https://cdn.technettv.com/channel/12972/logo_256_1684133882.png" group-title="Geral",TV BELTRÃO
+https://alanza.iptv2022.com/TV_BELTRAO/index.m3u8
+#EXTINF:-1 tvg-name="TV BOQUEIRÃO" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/12853/thumb_Logo_TV_Boqueira%CC%83o_4.png" group-title="Geral",TV BOQUEIRÃO
+https://alanza.iptv2022.com/TV_BOQUEIRAO/index.m3u8
+#EXTINF:-1 tvg-name="TV CNB" tvg-logo="https://cdn.technettv.com/channel/11551/logo_256_1683895304.png" group-title="Geral",TV CNB
+https://alanza.iptv2022.com/TV_CNB/index.m3u8
+#EXTINF:-1 tvg-name="TV DO CARRO" tvg-logo="https://cdn.technettv.com/channel/30073/logo_256.png" group-title="Geral",TV DO CARRO
+https://alanza.iptv2022.com/TV_DO_CARRO/index.m3u8
+#EXTINF:-1 tvg-name="TV ESTILO" tvg-logo="https://cdn.technettv.com/channel/12034/logo_256_1684131785.png" group-title="Geral",TV ESTILO
+https://alanza.iptv2022.com/TV_ESTILO/index.m3u8
+#EXTINF:-1 tvg-name="TV FELIZ" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/12832/thumb_image_2022-02-03_14-54-40.png" group-title="Geral",TV FELIZ
+https://alanza.iptv2022.com/TV_FELIZ/index.m3u8
+#EXTINF:-1 tvg-name="TV Gazin" tvg-logo="https://cdn.technettv.com/channel/31053/logo_256.png" group-title="Geral",TV Gazin
+https://alanza.iptv2022.com/TV_GAZIN/index.m3u8
+#EXTINF:-1 tvg-name="TV GRAMADO" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/11978/thumb_TV_GRAMADO.jpg" group-title="Geral",TV GRAMADO
+https://alanza.iptv2022.com/TV_GRAMADO/index.m3u8
+#EXTINF:-1 tvg-name="TV GUARULHOS" tvg-logo="https://cdn.technettv.com/channel/11922/logo_256_1684131815.png" group-title="Geral",TV GUARULHOS
+https://alanza.iptv2022.com/TV_GUARULHOS/index.m3u8
+#EXTINF:-1 tvg-name="TV ITAPÊ" tvg-logo="https://cdn.technettv.com/channel/12053/logo_256_1684131866.png" group-title="Geral",TV ITAPÊ
+https://alanza.iptv2022.com/TV_ITAPE/index.m3u8
+#EXTINF:-1 tvg-name="TV J.SID" tvg-logo="https://cdn.technettv.com/channel/12104/logo_256_1684133971.png" group-title="Geral",TV J.SID
+https://alanza.iptv2022.com/TV_J_SID/index.m3u8
+#EXTINF:-1 tvg-name="TV Manancial" tvg-logo="https://cdn.technettv.com/channel/32404/logo_256.png" group-title="Geral",TV Manancial
+https://alanza.iptv2022.com/TV_MANANCIAL/index.m3u8
+#EXTINF:-1 tvg-name="TV METROPOLITANA RIO" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/11866/thumb_TV_METROPOLITANA_RIO_new.png" group-title="Geral",TV METROPOLITANA RIO
+https://alanza.iptv2022.com/TV_METROPOLITANA_RIO/index.m3u8
+#EXTINF:-1 tvg-name="TV MON HD" tvg-logo="https://cdn.technettv.com/channel/11404/logo_256_1683890013.png" group-title="Geral",TV MON HD
+https://alanza.iptv2022.com/TV_MON_HD/index.m3u8
+#EXTINF:-1 tvg-name="TV MONTANHA" tvg-logo="https://cdn.technettv.com/channel/29891/logo_256.jpeg" group-title="Geral",TV MONTANHA
+https://alanza.iptv2022.com/TV_MONTANHA/index.m3u8
+#EXTINF:-1 tvg-name="TV Nordeste" tvg-logo="https://cdn.technettv.com/channel/31249/logo_256.jpeg" group-title="Geral",TV Nordeste
+https://alanza.iptv2022.com/TV_NORDESTE/index.m3u8
+#EXTINF:-1 tvg-name="TV NORDESTINA" tvg-logo="https://cdn.technettv.com/channel/13091/logo_256_1683890039.png" group-title="Geral",TV NORDESTINA
+https://alanza.iptv2022.com/TV_NORDESTINA/index.m3u8
+#EXTINF:-1 tvg-name="TV PAJEÚ" tvg-logo="https://cdn.technettv.com/channel/12097/logo_256_1683891800.png" group-title="Geral",TV PAJEÚ
+https://alanza.iptv2022.com/TV_PAJEU/index.m3u8
+#EXTINF:-1 tvg-name="TV PAMPA" tvg-logo="https://cdn.technettv.com/channel/11376/logo_256_1683892019.png" group-title="Geral",TV PAMPA
+https://alanza.iptv2022.com/TV_PAMPA/index.m3u8
+#EXTINF:-1 tvg-name="TV PRECABURA" tvg-logo="https://cdn.technettv.com/channel/13721/logo_256_1683892167.png" group-title="Geral",TV PRECABURA
+https://alanza.iptv2022.com/TV_PRECABURA/index.m3u8
+#EXTINF:-1 tvg-name="TV RECONCAVO" tvg-logo="https://cdn.technettv.com/channel/17452/logo_256_1686046966.png" group-title="Geral",TV RECONCAVO
+https://alanza.iptv2022.com/TV_RECONCAVO/index.m3u8
+#EXTINF:-1 tvg-name="TV SERRANA" tvg-logo="https://cdn.technettv.com/channel/32964/logo_256.png" group-title="Geral",TV SERRANA
+https://alanza.iptv2022.com/TV_SERRANA/index.m3u8
+#EXTINF:-1 tvg-name="TV TUDO" tvg-logo="https://cdn.technettv.com/channel/30080/logo_256.png" group-title="Geral",TV TUDO
+https://alanza.iptv2022.com/TV_TUDO/index.m3u8
+#EXTINF:-1 tvg-name="TV WTJMINAS" tvg-logo="https://cdn.technettv.com/channel/11523/logo_256_1714145334.jpeg" group-title="Geral",TV WTJMINAS
+https://alanza.iptv2022.com/TV_WTJMINAS/index.m3u8
+#EXTINF:-1 tvg-name="TVR SUL" tvg-logo="https://cdn.technettv.com/channel/12062/logo_256_1683876518.png" group-title="Geral",TVR SUL
+https://alanza.iptv2022.com/TVR_SUL/index.m3u8
+#EXTINF:-1 tvg-name="VIAMORENA" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/13063/thumb_VIAMORENA_new.png" group-title="Geral",VIAMORENA
+https://alanza.iptv2022.com/VIAMORENA/index.m3u8
+#EXTINF:-1 tvg-name="Vivax TV" tvg-logo="https://cdn.technettv.com/channel/22520/logo_256_1705938556.jpeg" group-title="Geral",Vivax TV
+https://alanza.iptv2022.com/VIVAX_TV/index.m3u8
+#EXTINF:-1 tvg-name="Wedo amor Pele Selavgem" tvg-logo="https://cdn.technettv.com/channel/36814/logo_256.png" group-title="Geral",Wedo amor Pele Selavgem
+https://alanza.iptv2022.com/WEDO_AMOR_PELE_SELAVGEM/index.m3u8
+#EXTINF:-1 tvg-name="WORDING TV" tvg-logo="https://cdn.technettv.com/channel/16878/logo_256_1678859066.jpg" group-title="Geral",WORDING TV
+https://alanza.iptv2022.com/WORDING_TV/index.m3u8
+#EXTINF:-1 tvg-name="Xtreme TV" tvg-logo="https://cdn.technettv.com/channel/12160/logo_256.jpg" group-title="Geral",Xtreme TV
+https://alanza.iptv2022.com/XTREME_TV/index.m3u8
+#EXTINF:-1 tvg-name="Yeeaah TV" tvg-logo="https://cdn.technettv.com/channel/11369/logo_256.jpg" group-title="Geral",Yeeaah TV
+https://alanza.iptv2022.com/YEEAAH_TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Clássicos" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/13252/thumb__TV_Cla%CC%81ssicos_.png" group-title="Movies",TV Clássicos
+https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+#EXTINF:-1 tvg-name="JOVEM PAN" tvg-logo="https://cdn.technettv.com/channel/27420/logo_256_1722534009.png" group-title="News",JOVEM PAN
+http://186.219.52.187/jp_news/index.m3u8
+#EXTINF:-1 tvg-name="RECORD NEWS" tvg-logo="https://cdn.technettv.com/channel/16941/logo_256_1679646852.png" group-title="News",RECORD NEWS
+http://45.177.114.115/RECORD_NEWS/index.m3u8
+#EXTINF:-1 tvg-name="Tv Folha do Campo" tvg-logo="https://cdn.technettv.com/channel/31011/logo_256.jpeg" group-title="News",Tv Folha do Campo
+https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
+#EXTINF:-1 tvg-name="TVídeoNews" tvg-logo="https://cdn.technettv.com/channel/12286/logo_256_1683876549.png" group-title="News",TVídeoNews
+https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
+#EXTINF:-1 tvg-name="GOSPEL CARTOON" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/14344/thumb_image_2022-06-23_08-04-53.png" group-title="Religious",GOSPEL CARTOON
+https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+#EXTINF:-1 tvg-name="TV MANÁ 1" tvg-logo="https://cdn.technettv.com/channel/13847/logo_256_1683889945.png" group-title="Religious",TV MANÁ 1
+https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TV MANÁ BRASIL" tvg-logo="https://cdn.technettv.com/channel/13854/logo_256_1683889957.png" group-title="Religious",TV MANÁ BRASIL
+https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TV COM" tvg-logo="https://cdn.technettv.com/channel/23283/logo_256_1709130413.png" group-title="Series",TV COM
+https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8
+#EXTINF:-1 tvg-name="KANUCA TV BRASIL" tvg-logo="https://cdn.technettv.com/channel/27861/logo_256_1724416089.png" group-title="Undefined",KANUCA TV BRASIL
+http://45.177.114.115/TV_BRASIL/index.m3u8
+#EXTINF:-1 tvg-name="Rede Família" tvg-logo="https://cdn.technettv.com/channel/11348/logo_256_1684137425.png" group-title="Undefined",Rede Família
+http://186.219.52.187/rede_familia/index.m3u8
+#EXTINF:-1 tvg-name="Rede UTV Brasil" tvg-logo="https://cdn.technettv.com/channel/12050/logo_256_1684138552.png" group-title="Undefined",Rede UTV Brasil
+http://45.177.114.115/TV_BRASIL/index.m3u8
+#EXTINF:-1 tvg-name="TV CIDADE 10" tvg-logo="https://cdn.technettv.com/channel/12804/logo_256.png" group-title="Undefined",TV CIDADE 10
+https://video01.kshost.com.br:4443/inside2133/inside2133/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Cultural HD" tvg-logo="https://cdn.technettv.com/channel/29912/logo_256.png" group-title="Undefined",TV Cultural HD
+http://45.177.114.115/TV_CULTURA/index.m3u8
+#EXTINF:-1 tvg-name="TV CULTURAL HD" tvg-logo="https://cdn.technettv.com/channel/30052/logo_256.png" group-title="Undefined",TV CULTURAL HD
+http://45.177.114.115/TV_CULTURA/index.m3u8
+#EXTINF:-1 tvg-name="TV História" tvg-logo="https://cdn.technettv.com/channel/30087/logo_256.png" group-title="Undefined",TV História
+https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
+#EXTINF:-1 tvg-name="TV SOL" tvg-logo="https://cdn.technettv.com/channel/12059/logo_256_1683877015.png" group-title="Undefined",TV SOL
+http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8
+#EXTINF:-1 tvg-name="TV VIDA NOVA" tvg-logo="https://cdn.technettv.com/channel/13749/logo_256_1683876721.png" group-title="Undefined",TV VIDA NOVA
+http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8

@@ -81,7 +81,7 @@ def main() -> int:
 
     if not args.skip_stream_check:
         print("==> Resolving / validating stream URLs (this may take a while)")
-        resolve_streams(fresh, sess)
+        resolve_streams(fresh, sess, keep_unverified=True, use_public_fallback=True)
         active_n = sum(1 for c in fresh if c.active)
         print(f"    Streams OK: {active_n}/{len(fresh)}")
     else:
@@ -122,12 +122,19 @@ def main() -> int:
     )
     print(f"==> Catalog snapshot: {catalog_file} ({len(fresh)} channels)")
 
-    write_m3u(m3u_file, merged, playlist_name="BrasilAoVivo", include_inactive=False)
-    stats = m3u_stats(generate_m3u(merged, include_inactive=False))
-    print(f"==> M3U (active only): {m3u_file} — {stats}")
+    # Main list: all channels with any stream URL (verified + best-effort)
+    write_m3u(m3u_file, merged, playlist_name="BrasilAoVivo", include_inactive=True, only_verified=False)
+    stats = m3u_stats(generate_m3u(merged, include_inactive=True, only_verified=False))
+    print(f"==> M3U (completa): {m3u_file} — {stats}")
 
-    write_m3u(m3u_all_file, merged, playlist_name="BrasilAoVivo (grace)", include_inactive=True)
-    print(f"==> M3U (with grace inactive): {m3u_all_file}")
+    # Strict verified-only list
+    m3u_verified = data_dir / "brasilaovivo_verified.m3u"
+    write_m3u(m3u_verified, merged, playlist_name="BrasilAoVivo Verified", include_inactive=False, only_verified=True)
+    stats_v = m3u_stats(generate_m3u(merged, include_inactive=False, only_verified=True))
+    print(f"==> M3U (somente validados): {m3u_verified} — {stats_v}")
+
+    write_m3u(m3u_all_file, merged, playlist_name="BrasilAoVivo (grace)", include_inactive=True, only_verified=False)
+    print(f"==> M3U (grace): {m3u_all_file}")
 
     print("\n--- Summary ---")
     print(f"Total tracked: {len(merged)}")

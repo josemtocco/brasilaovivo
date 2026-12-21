@@ -18,8 +18,13 @@ from scraper import Channel
 def generate_m3u(
     channels: list[Channel],
     playlist_name: str = "BrasilAoVivo",
-    include_inactive: bool = False,
+    include_inactive: bool = True,
+    only_verified: bool = False,
 ) -> str:
+    """
+    include_inactive: keep channels that failed live check but still have a URL
+    only_verified: if True, only active (validated) streams
+    """
     lines: list[str] = [
         "#EXTM3U",
         f'#PLAYLIST:{playlist_name}',
@@ -29,6 +34,8 @@ def generate_m3u(
     by_cat: dict[str, list[Channel]] = {}
     for ch in channels:
         if not ch.stream_url:
+            continue
+        if only_verified and not ch.active:
             continue
         if not ch.active and not include_inactive:
             continue

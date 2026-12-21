@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T17:58:28Z",
+  "updated_at": "2026-12-21T18:12:26Z",
   "count": 127,
-  "active": 25,
+  "active": 50,
   "channels": [
     {
       "name": "Adesso TV",
@@ -13,7 +13,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:30Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -26,7 +26,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:31Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -37,9 +37,9 @@
       "stream_url": "https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8",
       "page_url": "https://brasilaovivo.tv/canal-ricos",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:37Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -50,9 +50,9 @@
       "stream_url": "https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8",
       "page_url": "https://brasilaovivo.tv/canal_tv_rio",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:37Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -63,9 +63,9 @@
       "stream_url": "https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8",
       "page_url": "https://brasilaovivo.tv/central_tv",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:38Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -78,7 +78,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:38Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -89,9 +89,9 @@
       "stream_url": "https://stream.ichibantv.com:3764/hybrid/play.m3u8",
       "page_url": "https://brasilaovivo.tv/geekdot",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:39Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -104,7 +104,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:39Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -117,7 +117,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:39Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -128,9 +128,9 @@
       "stream_url": "http://45.177.114.115/TV_BRASIL/index.m3u8",
       "page_url": "https://brasilaovivo.tv/kanuca-tv-brasil",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:45Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -143,7 +143,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:46Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -156,7 +156,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:46Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -169,7 +169,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:46Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -182,7 +182,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:46Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -195,7 +195,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:47Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -206,9 +206,9 @@
       "stream_url": "http://170.84.165.204/Record_HD/index.m3u8",
       "page_url": "https://brasilaovivo.tv/record",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:47Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -219,9 +219,9 @@
       "stream_url": "http://45.177.114.115/RECORD_NEWS/index.m3u8",
       "page_url": "https://brasilaovivo.tv/record-news",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:53Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -234,7 +234,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:54Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -247,7 +247,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:54Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -258,9 +258,9 @@
       "stream_url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8",
       "page_url": "https://brasilaovivo.tv/rede_sdp_tv",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:54Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -273,7 +273,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:55Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -284,9 +284,9 @@
       "stream_url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8",
       "page_url": "https://brasilaovivo.tv/rede-tv",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:55Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -299,7 +299,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:57:55Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -310,9 +310,9 @@
       "stream_url": "http://45.177.114.115/TV_BRASIL/index.m3u8",
       "page_url": "https://brasilaovivo.tv/rede_utv_brasil",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:01Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -323,9 +323,9 @@
       "stream_url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8",
       "page_url": "https://brasilaovivo.tv/retro_cartoon",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:02Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -338,7 +338,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:02Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -351,7 +351,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:03Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -362,9 +362,9 @@
       "stream_url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
       "page_url": "https://brasilaovivo.tv/tela-brasil-tv",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:04Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -377,7 +377,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:04Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -388,9 +388,9 @@
       "stream_url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8",
       "page_url": "https://brasilaovivo.tv/tv_channel_network",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:04Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -401,9 +401,9 @@
       "stream_url": "https://video01.kshost.com.br:4443/inside2133/inside2133/playlist.m3u8",
       "page_url": "https://brasilaovivo.tv/tv-cidade-10",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:04Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -414,9 +414,9 @@
       "stream_url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
       "page_url": "https://brasilaovivo.tv/tv-cidade-brasil",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:04Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -427,9 +427,9 @@
       "stream_url": "https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8",
       "page_url": "https://brasilaovivo.tv/tv-clssicos",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:05Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -440,9 +440,9 @@
       "stream_url": "https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8",
       "page_url": "https://brasilaovivo.tv/tv-com",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:05Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -453,9 +453,9 @@
       "stream_url": "http://45.177.114.115/TV_CULTURA/index.m3u8",
       "page_url": "https://brasilaovivo.tv/tv-cultura-hd",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:11Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -466,9 +466,9 @@
       "stream_url": "http://45.177.114.115/TV_CULTURA/index.m3u8",
       "page_url": "https://brasilaovivo.tv/tv-cultural-hd",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:17Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -479,9 +479,9 @@
       "stream_url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
       "page_url": "https://brasilaovivo.tv/tv-folha-do-campo",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:17Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -492,9 +492,9 @@
       "stream_url": "https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8",
       "page_url": "https://brasilaovivo.tv/tv-historia",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:17Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -507,7 +507,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:18Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -520,7 +520,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:18Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -531,9 +531,9 @@
       "stream_url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
       "page_url": "https://brasilaovivo.tv/tv-litoral-rn",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:19Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -546,7 +546,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:20Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -559,7 +559,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:20Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -572,7 +572,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:20Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -583,9 +583,9 @@
       "stream_url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
       "page_url": "https://brasilaovivo.tv/tv_sol",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:20Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -598,7 +598,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:20Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -611,7 +611,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:21Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -624,7 +624,7 @@
       "our_id": null,
       "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:21Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -635,9 +635,9 @@
       "stream_url": "https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8",
       "page_url": "https://brasilaovivo.tv/vrt_channel",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -648,9 +648,9 @@
       "stream_url": "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8",
       "page_url": "https://brasilaovivo.tv/w1_web_tv",
       "our_id": null,
-      "active": false,
+      "active": true,
       "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -662,8 +662,8 @@
       "page_url": "https://brasilaovivo.tv/assim_e_portugal_tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -675,8 +675,8 @@
       "page_url": "https://brasilaovivo.tv/atitudenew",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -688,8 +688,8 @@
       "page_url": "https://brasilaovivo.tv/auge-tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -701,8 +701,8 @@
       "page_url": "https://brasilaovivo.tv/awtv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -714,8 +714,8 @@
       "page_url": "https://brasilaovivo.tv/blits_tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -727,8 +727,8 @@
       "page_url": "https://brasilaovivo.tv/brazi_tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -740,8 +740,8 @@
       "page_url": "https://brasilaovivo.tv/bs-tv-online",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -753,8 +753,8 @@
       "page_url": "https://brasilaovivo.tv/bstv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -766,8 +766,8 @@
       "page_url": "https://brasilaovivo.tv/canal_dez_fernandopolis",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -779,8 +779,8 @@
       "page_url": "https://brasilaovivo.tv/caravana-play",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -792,8 +792,8 @@
       "page_url": "https://brasilaovivo.tv/cristo_vive",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -805,8 +805,8 @@
       "page_url": "https://brasilaovivo.tv/d_tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -818,8 +818,8 @@
       "page_url": "https://brasilaovivo.tv/diario_do_sertao",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -831,8 +831,8 @@
       "page_url": "https://brasilaovivo.tv/kk_tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -844,8 +844,8 @@
       "page_url": "https://brasilaovivo.tv/kuriakos_music",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -857,8 +857,8 @@
       "page_url": "https://brasilaovivo.tv/kuriakos_tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -870,8 +870,8 @@
       "page_url": "https://brasilaovivo.tv/lucas-tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -883,8 +883,8 @@
       "page_url": "https://brasilaovivo.tv/mana_igreja_online",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -896,8 +896,8 @@
       "page_url": "https://brasilaovivo.tv/masper-tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -909,8 +909,8 @@
       "page_url": "https://brasilaovivo.tv/mjr_tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -922,8 +922,8 @@
       "page_url": "https://brasilaovivo.tv/ngt_sp",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -935,8 +935,8 @@
       "page_url": "https://brasilaovivo.tv/nova-tvi",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -948,8 +948,8 @@
       "page_url": "https://brasilaovivo.tv/nsports",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -961,8 +961,8 @@
       "page_url": "https://brasilaovivo.tv/nz-tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -974,8 +974,8 @@
       "page_url": "https://brasilaovivo.tv/play-tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -987,8 +987,8 @@
       "page_url": "https://brasilaovivo.tv/polidoro_tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1000,8 +1000,8 @@
       "page_url": "https://brasilaovivo.tv/pooptv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1013,8 +1013,8 @@
       "page_url": "https://brasilaovivo.tv/qtal_channel",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1026,8 +1026,8 @@
       "page_url": "https://brasilaovivo.tv/rede_evangelizar",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1039,8 +1039,8 @@
       "page_url": "https://brasilaovivo.tv/rede_metropole",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1052,8 +1052,8 @@
       "page_url": "https://brasilaovivo.tv/rede_qdm",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1065,8 +1065,8 @@
       "page_url": "https://brasilaovivo.tv/rede_sim",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1078,8 +1078,8 @@
       "page_url": "https://brasilaovivo.tv/reviva-tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1091,8 +1091,8 @@
       "page_url": "https://brasilaovivo.tv/rs-news",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1104,8 +1104,8 @@
       "page_url": "https://brasilaovivo.tv/rs_news_sports_2",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1117,8 +1117,8 @@
       "page_url": "https://brasilaovivo.tv/rs_news_sports_3",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1130,8 +1130,8 @@
       "page_url": "https://brasilaovivo.tv/rs_news_sports_4",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1143,8 +1143,8 @@
       "page_url": "https://brasilaovivo.tv/rs_news_sports_5",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1156,8 +1156,8 @@
       "page_url": "https://brasilaovivo.tv/rs-play",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1169,8 +1169,8 @@
       "page_url": "https://brasilaovivo.tv/semear_tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1182,8 +1182,8 @@
       "page_url": "https://brasilaovivo.tv/sophia_tv_pt",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1195,8 +1195,8 @@
       "page_url": "https://brasilaovivo.tv/sries-classic",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1208,8 +1208,8 @@
       "page_url": "https://brasilaovivo.tv/tv-100-caipira",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1221,8 +1221,8 @@
       "page_url": "https://brasilaovivo.tv/tv-alagoinha",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1234,8 +1234,8 @@
       "page_url": "https://brasilaovivo.tv/tv-apstolos",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1247,8 +1247,8 @@
       "page_url": "https://brasilaovivo.tv/tv_avivando_nacoes",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1260,8 +1260,8 @@
       "page_url": "https://brasilaovivo.tv/tv_beltrao",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1273,8 +1273,8 @@
       "page_url": "https://brasilaovivo.tv/tv_boqueirao",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1286,8 +1286,8 @@
       "page_url": "https://brasilaovivo.tv/tv_cnb",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1299,8 +1299,8 @@
       "page_url": "https://brasilaovivo.tv/tv-do-carro",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1312,8 +1312,8 @@
       "page_url": "https://brasilaovivo.tv/tv_estilo",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1325,8 +1325,8 @@
       "page_url": "https://brasilaovivo.tv/tv_feliz",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1338,8 +1338,8 @@
       "page_url": "https://brasilaovivo.tv/tv-gazin",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1351,8 +1351,8 @@
       "page_url": "https://brasilaovivo.tv/tv_gramado",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1364,8 +1364,8 @@
       "page_url": "https://brasilaovivo.tv/tv_guarulhos",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1377,8 +1377,8 @@
       "page_url": "https://brasilaovivo.tv/tv_itape",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1390,8 +1390,8 @@
       "page_url": "https://brasilaovivo.tv/tv_j_sid",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1403,8 +1403,8 @@
       "page_url": "https://brasilaovivo.tv/tv-manancial",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1416,8 +1416,8 @@
       "page_url": "https://brasilaovivo.tv/tv_metropolitana_rio",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1429,8 +1429,8 @@
       "page_url": "https://brasilaovivo.tv/tv_mon_hd",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1442,8 +1442,8 @@
       "page_url": "https://brasilaovivo.tv/tv-montanha",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1455,8 +1455,8 @@
       "page_url": "https://brasilaovivo.tv/tv-nordeste",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1468,8 +1468,8 @@
       "page_url": "https://brasilaovivo.tv/tv_nordestina",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1481,8 +1481,8 @@
       "page_url": "https://brasilaovivo.tv/tv_pajeu",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1494,8 +1494,8 @@
       "page_url": "https://brasilaovivo.tv/tv_pampa",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1507,8 +1507,8 @@
       "page_url": "https://brasilaovivo.tv/tv_precabura",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1520,8 +1520,8 @@
       "page_url": "https://brasilaovivo.tv/tv_reconcavo",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1533,8 +1533,8 @@
       "page_url": "https://brasilaovivo.tv/tv-serrana",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1546,8 +1546,8 @@
       "page_url": "https://brasilaovivo.tv/tv-tudo",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1559,8 +1559,8 @@
       "page_url": "https://brasilaovivo.tv/tv_wtjminas",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1572,8 +1572,8 @@
       "page_url": "https://brasilaovivo.tv/tvr_sul",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1585,8 +1585,8 @@
       "page_url": "https://brasilaovivo.tv/viamorena",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1598,8 +1598,8 @@
       "page_url": "https://brasilaovivo.tv/vivax-tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1611,8 +1611,8 @@
       "page_url": "https://brasilaovivo.tv/wedo-amor-pele-selavgem",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1624,8 +1624,8 @@
       "page_url": "https://brasilaovivo.tv/wording-tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1637,8 +1637,8 @@
       "page_url": "https://brasilaovivo.tv/xtreme_tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     },
     {
@@ -1650,8 +1650,8 @@
       "page_url": "https://brasilaovivo.tv/yeeaah_tv",
       "our_id": null,
       "active": false,
-      "inactive_count": 0,
-      "last_checked": "2026-12-21T17:58:28Z",
+      "inactive_count": 1,
+      "last_checked": "2026-12-21T18:12:26Z",
       "source": "brasilaovivo.tv"
     }
   ]

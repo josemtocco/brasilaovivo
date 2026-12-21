@@ -1,0 +1,896 @@
+{
+  "source": "https://brasilaovivo.tv/",
+  "updated_at": "2026-12-21T17:30:10Z",
+  "count": 127,
+  "channels": [
+    {
+      "name": "TV SERRANA",
+      "address": "tv-serrana",
+      "logo": "https://cdn.technettv.com/channel/32964/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-serrana"
+    },
+    {
+      "name": "REDE BRASIL DE TELEVISÃO",
+      "address": "rede_brasil_de_televisao",
+      "logo": "https://cdn.technettv.com/channel/11607/logo_256_1684137334.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rede_brasil_de_televisao"
+    },
+    {
+      "name": "RETRÔ CARTOON",
+      "address": "retro_cartoon",
+      "logo": "https://cdn.technettv.com/channel/14295/logo_256_1684138541.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/retro_cartoon"
+    },
+    {
+      "name": "AWTV",
+      "address": "awtv",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/12426/thumb_image_2021-12-24_13-41-21.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/awtv"
+    },
+    {
+      "name": "Xtreme TV",
+      "address": "xtreme_tv",
+      "logo": "https://cdn.technettv.com/channel/12160/logo_256.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/xtreme_tv"
+    },
+    {
+      "name": "TV J.SID",
+      "address": "tv_j_sid",
+      "logo": "https://cdn.technettv.com/channel/12104/logo_256_1684133971.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_j_sid"
+    },
+    {
+      "name": "TV Clássicos",
+      "address": "tv-clssicos",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/13252/thumb__TV_Cla%CC%81ssicos_.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-clssicos"
+    },
+    {
+      "name": "GOSPEL CARTOON",
+      "address": "gospel_cartoon",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/14344/thumb_image_2022-06-23_08-04-53.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/gospel_cartoon"
+    },
+    {
+      "name": "SÉRIES CLASSIC",
+      "address": "sries-classic",
+      "logo": "https://cdn.technettv.com/channel/19636/logo_256_1696511670.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/sries-classic"
+    },
+    {
+      "name": "BRAZI TV",
+      "address": "brazi_tv",
+      "logo": "https://cdn.technettv.com/channel/13896/logo_256_1683873141.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/brazi_tv"
+    },
+    {
+      "name": "Rede Família",
+      "address": "rede_familia",
+      "logo": "https://cdn.technettv.com/channel/11348/logo_256_1684137425.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rede_familia"
+    },
+    {
+      "name": "QTAL CHANNEL",
+      "address": "qtal_channel",
+      "logo": "https://cdn.technettv.com/channel/11733/logo_256_1684136773.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/qtal_channel"
+    },
+    {
+      "name": "PoopTV",
+      "address": "pooptv",
+      "logo": "https://cdn.technettv.com/channel/24732/logo_256_1718899121.webp",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/pooptv"
+    },
+    {
+      "name": "AtitudeNew",
+      "address": "atitudenew",
+      "logo": "https://cdn.technettv.com/channel/24816/logo_256_1713960741.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/atitudenew"
+    },
+    {
+      "name": "Auge TV",
+      "address": "auge-tv",
+      "logo": "https://cdn.technettv.com/channel/24928/logo_256_1714756352.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/auge-tv"
+    },
+    {
+      "name": "Wedo amor Pele Selavgem",
+      "address": "wedo-amor-pele-selavgem",
+      "logo": "https://cdn.technettv.com/channel/36814/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/wedo-amor-pele-selavgem"
+    },
+    {
+      "name": "Central TV",
+      "address": "central_tv",
+      "logo": "https://cdn.technettv.com/channel/11439/logo_256_1684130431.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/central_tv"
+    },
+    {
+      "name": "BLITS TV",
+      "address": "blits_tv",
+      "logo": "https://cdn.technettv.com/channel/11747/logo_256_1683873009.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/blits_tv"
+    },
+    {
+      "name": "REDE SPTV",
+      "address": "rede_sptv",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/12454/thumb_image_2021-12-27_17-57-24.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rede_sptv"
+    },
+    {
+      "name": "Rede Evangelizar",
+      "address": "rede_evangelizar",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/11362/thumb_Rede_Evangelizar_new.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rede_evangelizar"
+    },
+    {
+      "name": "MJR TV",
+      "address": "mjr_tv",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/14372/thumb_image_2022-06-27_15-13-34.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/mjr_tv"
+    },
+    {
+      "name": "TV WTJMINAS",
+      "address": "tv_wtjminas",
+      "logo": "https://cdn.technettv.com/channel/11523/logo_256_1714145334.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_wtjminas"
+    },
+    {
+      "name": "CANAL TV RIO",
+      "address": "canal_tv_rio",
+      "logo": "https://cdn.technettv.com/channel/13784/logo_256_1683873725.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/canal_tv_rio"
+    },
+    {
+      "name": "VIAMORENA",
+      "address": "viamorena",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/13063/thumb_VIAMORENA_new.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/viamorena"
+    },
+    {
+      "name": "D+ TV",
+      "address": "d_tv",
+      "logo": "https://cdn.technettv.com/channel/11845/logo_256_1684131330.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/d_tv"
+    },
+    {
+      "name": "TV PAMPA",
+      "address": "tv_pampa",
+      "logo": "https://cdn.technettv.com/channel/11376/logo_256_1683892019.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_pampa"
+    },
+    {
+      "name": "REDE QDM",
+      "address": "rede_qdm",
+      "logo": "https://cdn.technettv.com/channel/11740/logo_256_1684140385.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rede_qdm"
+    },
+    {
+      "name": "KURIAKOS CINE",
+      "address": "kuriakos_cine",
+      "logo": "https://cdn.technettv.com/channel/14589/logo_256_1684134363.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/kuriakos_cine"
+    },
+    {
+      "name": "TV METROPOLITANA RIO",
+      "address": "tv_metropolitana_rio",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/11866/thumb_TV_METROPOLITANA_RIO_new.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_metropolitana_rio"
+    },
+    {
+      "name": "TV BELTRÃO",
+      "address": "tv_beltrao",
+      "logo": "https://cdn.technettv.com/channel/12972/logo_256_1684133882.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_beltrao"
+    },
+    {
+      "name": "Rede Metrópole",
+      "address": "rede_metropole",
+      "logo": "https://cdn.technettv.com/channel/11418/logo_256_1684140422.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rede_metropole"
+    },
+    {
+      "name": "Polidoro TV",
+      "address": "polidoro_tv",
+      "logo": "https://cdn.technettv.com/channel/11383/logo_256.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/polidoro_tv"
+    },
+    {
+      "name": "NGT SP",
+      "address": "ngt_sp",
+      "logo": "https://cdn.technettv.com/channel/13910/logo_256_1684135944.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/ngt_sp"
+    },
+    {
+      "name": "TV RECONCAVO",
+      "address": "tv_reconcavo",
+      "logo": "https://cdn.technettv.com/channel/17452/logo_256_1686046966.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_reconcavo"
+    },
+    {
+      "name": "TVídeoNews",
+      "address": "tvideonews",
+      "logo": "https://cdn.technettv.com/channel/12286/logo_256_1683876549.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tvideonews"
+    },
+    {
+      "name": "TV NORDESTINA",
+      "address": "tv_nordestina",
+      "logo": "https://cdn.technettv.com/channel/13091/logo_256_1683890039.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_nordestina"
+    },
+    {
+      "name": "CRISTO VIVE",
+      "address": "cristo_vive",
+      "logo": "https://cdn.technettv.com/channel/12937/logo_256_1684130878.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/cristo_vive"
+    },
+    {
+      "name": "Yeeaah TV",
+      "address": "yeeaah_tv",
+      "logo": "https://cdn.technettv.com/channel/11369/logo_256.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/yeeaah_tv"
+    },
+    {
+      "name": "ASSIM É PORTUGAL TV",
+      "address": "assim_e_portugal_tv",
+      "logo": "https://cdn.technettv.com/channel/12153/logo_256_1683872503.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/assim_e_portugal_tv"
+    },
+    {
+      "name": "TV MON HD",
+      "address": "tv_mon_hd",
+      "logo": "https://cdn.technettv.com/channel/11404/logo_256_1683890013.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_mon_hd"
+    },
+    {
+      "name": "Rede UTV Brasil",
+      "address": "rede_utv_brasil",
+      "logo": "https://cdn.technettv.com/channel/12050/logo_256_1684138552.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rede_utv_brasil"
+    },
+    {
+      "name": "VRT CHANNEL",
+      "address": "vrt_channel",
+      "logo": "https://cdn.technettv.com/channel/13917/logo_256_1683872321.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/vrt_channel"
+    },
+    {
+      "name": "TV CATVE",
+      "address": "tv_catve",
+      "logo": "https://cdn.technettv.com/channel/13245/logo_256_1684133792.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_catve"
+    },
+    {
+      "name": "Adesso TV",
+      "address": "adesso_tv",
+      "logo": "https://cdn.technettv.com/channel/11565/logo_256_1683871183.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/adesso_tv"
+    },
+    {
+      "name": "KURIAKOS KIDS",
+      "address": "kuriakos_kids",
+      "logo": "https://cdn.technettv.com/channel/13833/logo_256_1684134378.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/kuriakos_kids"
+    },
+    {
+      "name": "TV FELIZ",
+      "address": "tv_feliz",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/12832/thumb_image_2022-02-03_14-54-40.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_feliz"
+    },
+    {
+      "name": "TV VIDA NOVA",
+      "address": "tv_vida_nova",
+      "logo": "https://cdn.technettv.com/channel/13749/logo_256_1683876721.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_vida_nova"
+    },
+    {
+      "name": "REDE SIM",
+      "address": "rede_sim",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/11656/thumb_redesim.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rede_sim"
+    },
+    {
+      "name": "TV Life América",
+      "address": "nova_tv_matopiba",
+      "logo": "https://cdn.technettv.com/channel/11705/logo_256.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/nova_tv_matopiba"
+    },
+    {
+      "name": "Com Brasil",
+      "address": "com_brasil",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/11425/thumb_Group_56.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/com_brasil"
+    },
+    {
+      "name": "SEMEAR TV",
+      "address": "semear_tv",
+      "logo": "https://cdn.technettv.com/channel/13119/logo_256_1684135583.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/semear_tv"
+    },
+    {
+      "name": "RS NEWS SPORTS 4",
+      "address": "rs_news_sports_4",
+      "logo": "https://cdn.technettv.com/channel/13567/logo_256_1728335621.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rs_news_sports_4"
+    },
+    {
+      "name": "Diário do Sertão",
+      "address": "diario_do_sertao",
+      "logo": "https://cdn.technettv.com/channel/11957/logo_256_1684131510.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/diario_do_sertao"
+    },
+    {
+      "name": "TV MANÁ BRASIL",
+      "address": "tv_mana_brasil",
+      "logo": "https://cdn.technettv.com/channel/13854/logo_256_1683889957.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_mana_brasil"
+    },
+    {
+      "name": "TV GUARULHOS",
+      "address": "tv_guarulhos",
+      "logo": "https://cdn.technettv.com/channel/11922/logo_256_1684131815.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_guarulhos"
+    },
+    {
+      "name": "RS NEWS SPORTS 5",
+      "address": "rs_news_sports_5",
+      "logo": "https://cdn.technettv.com/channel/13574/logo_256_1728335565.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rs_news_sports_5"
+    },
+    {
+      "name": "CANAL DEZ Fernandópolis",
+      "address": "canal_dez_fernandopolis",
+      "logo": "https://cdn.technettv.com/channel/12052/logo_256_1683873660.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/canal_dez_fernandopolis"
+    },
+    {
+      "name": "TV PRECABURA",
+      "address": "tv_precabura",
+      "logo": "https://cdn.technettv.com/channel/13721/logo_256_1683892167.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_precabura"
+    },
+    {
+      "name": "TV APÓSTOLOS",
+      "address": "tv-apstolos",
+      "logo": "https://cdn.technettv.com/channel/19405/logo_256_1695137911.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-apstolos"
+    },
+    {
+      "name": "TV ESTILO",
+      "address": "tv_estilo",
+      "logo": "https://cdn.technettv.com/channel/12034/logo_256_1684131785.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_estilo"
+    },
+    {
+      "name": "RS NEWS SPORTS 2",
+      "address": "rs_news_sports_2",
+      "logo": "https://cdn.technettv.com/channel/12258/logo_256_1728335656.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rs_news_sports_2"
+    },
+    {
+      "name": "TV AVIVANDO NAÇÕES",
+      "address": "tv_avivando_nacoes",
+      "logo": "https://cdn.technettv.com/channel/11859/logo_256_1685931006.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_avivando_nacoes"
+    },
+    {
+      "name": "MANÁ IGREJA ONLINE",
+      "address": "mana_igreja_online",
+      "logo": "https://cdn.technettv.com/channel/14603/logo_256_1684135600.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/mana_igreja_online"
+    },
+    {
+      "name": "PRIMER TV",
+      "address": "primer_tv",
+      "logo": "https://cdn.technettv.com/channel/12986/logo_256_1684136404.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/primer_tv"
+    },
+    {
+      "name": "W1 Web TV",
+      "address": "w1_web_tv",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/15296/thumb_W1_Web_TV.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/w1_web_tv"
+    },
+    {
+      "name": "RS NEWS SPORTS 3",
+      "address": "rs_news_sports_3",
+      "logo": "https://cdn.technettv.com/channel/13504/logo_256_1728335692.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rs_news_sports_3"
+    },
+    {
+      "name": "TV PAJEÚ",
+      "address": "tv_pajeu",
+      "logo": "https://cdn.technettv.com/channel/12097/logo_256_1683891800.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_pajeu"
+    },
+    {
+      "name": "KK TV",
+      "address": "kk_tv",
+      "logo": "https://cdn.technettv.com/channel/14596/logo_256_1684134314.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/kk_tv"
+    },
+    {
+      "name": "KURIAKOS TV",
+      "address": "kuriakos_tv",
+      "logo": "https://cdn.technettv.com/channel/13840/logo_256_1684134409.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/kuriakos_tv"
+    },
+    {
+      "name": "TV ITAPÊ",
+      "address": "tv_itape",
+      "logo": "https://cdn.technettv.com/channel/12053/logo_256_1684131866.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_itape"
+    },
+    {
+      "name": "TV BOQUEIRÃO",
+      "address": "tv_boqueirao",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/12853/thumb_Logo_TV_Boqueira%CC%83o_4.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_boqueirao"
+    },
+    {
+      "name": "REDE SDP TV",
+      "address": "rede_sdp_tv",
+      "logo": "https://cdn.technettv.com/channel/12776/logo_256.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rede_sdp_tv"
+    },
+    {
+      "name": "TV GRAMADO",
+      "address": "tv_gramado",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/11978/thumb_TV_GRAMADO.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_gramado"
+    },
+    {
+      "name": "TV CNB",
+      "address": "tv_cnb",
+      "logo": "https://cdn.technettv.com/channel/11551/logo_256_1683895304.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_cnb"
+    },
+    {
+      "name": "TV PORTAL FALA LITORAL",
+      "address": "tv_portal_fala_litoral",
+      "logo": "https://cdn.technettv.com/channel/13805/logo_256_1683892110.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_portal_fala_litoral"
+    },
+    {
+      "name": "TV MANÁ 1",
+      "address": "tv_mana_1",
+      "logo": "https://cdn.technettv.com/channel/13847/logo_256_1683889945.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_mana_1"
+    },
+    {
+      "name": "TVR SUL",
+      "address": "tvr_sul",
+      "logo": "https://cdn.technettv.com/channel/12062/logo_256_1683876518.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tvr_sul"
+    },
+    {
+      "name": "TV SOL",
+      "address": "tv_sol",
+      "logo": "https://cdn.technettv.com/channel/12059/logo_256_1683877015.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_sol"
+    },
+    {
+      "name": "SUPREME MASTER TV",
+      "address": "supreme_master_tv",
+      "logo": "https://cdn.technettv.com/channel/14134/logo_256_1684135460.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/supreme_master_tv"
+    },
+    {
+      "name": "KURIAKOS MUSIC",
+      "address": "kuriakos_music",
+      "logo": "https://cdn.technettv.com/channel/13861/logo_256_1684134395.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/kuriakos_music"
+    },
+    {
+      "name": "CARAVANA PLAY",
+      "address": "caravana-play",
+      "logo": "https://cdn.technettv.com/channel/15730/logo_256_1722534191.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/caravana-play"
+    },
+    {
+      "name": "Geekdot",
+      "address": "geekdot",
+      "logo": "https://cdn.technettv.com/channel/24746/logo_256_1713194298.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/geekdot"
+    },
+    {
+      "name": "TV Cultural HD",
+      "address": "tv-cultura-hd",
+      "logo": "https://cdn.technettv.com/channel/29912/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-cultura-hd"
+    },
+    {
+      "name": "RS NEWS",
+      "address": "rs-news",
+      "logo": "https://cdn.technettv.com/channel/29261/logo_256_1731609884.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rs-news"
+    },
+    {
+      "name": "RS TV",
+      "address": "rs-tv",
+      "logo": "https://cdn.technettv.com/channel/29268/logo_256_1731613016.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rs-tv"
+    },
+    {
+      "name": "TV Cidade Brasil",
+      "address": "tv-cidade-brasil",
+      "logo": "https://cdn.technettv.com/channel/29303/logo_256_1731943025.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-cidade-brasil"
+    },
+    {
+      "name": "TV MONTANHA",
+      "address": "tv-montanha",
+      "logo": "https://cdn.technettv.com/channel/29891/logo_256.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-montanha"
+    },
+    {
+      "name": "TV CULTURAL HD",
+      "address": "tv-cultural-hd",
+      "logo": "https://cdn.technettv.com/channel/30052/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-cultural-hd"
+    },
+    {
+      "name": "TV DO CARRO",
+      "address": "tv-do-carro",
+      "logo": "https://cdn.technettv.com/channel/30073/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-do-carro"
+    },
+    {
+      "name": "TV TUDO",
+      "address": "tv-tudo",
+      "logo": "https://cdn.technettv.com/channel/30080/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-tudo"
+    },
+    {
+      "name": "TV História",
+      "address": "tv-historia",
+      "logo": "https://cdn.technettv.com/channel/30087/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-historia"
+    },
+    {
+      "name": "BEM MAIS TV",
+      "address": "bem-mais-tv",
+      "logo": "https://cdn.technettv.com/channel/30241/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/bem-mais-tv"
+    },
+    {
+      "name": "Canal Ricos",
+      "address": "canal-ricos",
+      "logo": "https://cdn.technettv.com/channel/23640/logo_256_1710314592.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/canal-ricos"
+    },
+    {
+      "name": "MaisUm",
+      "address": "maisum",
+      "logo": "https://cdn.technettv.com/channel/24753/logo_256_1713194412.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/maisum"
+    },
+    {
+      "name": "TV COM",
+      "address": "tv-com",
+      "logo": "https://cdn.technettv.com/channel/23283/logo_256_1709130413.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-com"
+    },
+    {
+      "name": "Lucas Tv",
+      "address": "lucas-tv",
+      "logo": "https://cdn.technettv.com/channel/24501/logo_256_1711642535.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/lucas-tv"
+    },
+    {
+      "name": "WORDING TV",
+      "address": "wording-tv",
+      "logo": "https://cdn.technettv.com/channel/16878/logo_256_1678859066.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/wording-tv"
+    },
+    {
+      "name": "REVIVA TV",
+      "address": "reviva-tv",
+      "logo": "https://cdn.technettv.com/channel/26538/logo_256_1717512414.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/reviva-tv"
+    },
+    {
+      "name": "TELA BRASIL TV",
+      "address": "tela-brasil-tv",
+      "logo": "https://cdn.technettv.com/channel/26545/logo_256_1717513213.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tela-brasil-tv"
+    },
+    {
+      "name": "TV 100% CAIPIRA",
+      "address": "tv-100-caipira",
+      "logo": "https://cdn.technettv.com/channel/26818/logo_256_1719432012.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-100-caipira"
+    },
+    {
+      "name": "REDE TV MAIS",
+      "address": "rede-tv-mais",
+      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/13756/thumb_REDE_TV_MAIS.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rede-tv-mais"
+    },
+    {
+      "name": "KANUCA TV BRASIL",
+      "address": "kanuca-tv-brasil",
+      "logo": "https://cdn.technettv.com/channel/27861/logo_256_1724416089.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/kanuca-tv-brasil"
+    },
+    {
+      "name": "TV Alagoinha",
+      "address": "tv-alagoinha",
+      "logo": "https://cdn.technettv.com/channel/28743/logo_256_1728397412.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-alagoinha"
+    },
+    {
+      "name": "TV LITORAL RN",
+      "address": "tv-litoral-rn",
+      "logo": "https://cdn.technettv.com/channel/28757/logo_256_1731005149.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-litoral-rn"
+    },
+    {
+      "name": "TV Channel Network",
+      "address": "tv_channel_network",
+      "logo": "https://cdn.technettv.com/channel/11355/logo_256.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv_channel_network"
+    },
+    {
+      "name": "BS-TV Online",
+      "address": "bs-tv-online",
+      "logo": "https://cdn.technettv.com/channel/28995/logo_256_1729865032.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/bs-tv-online"
+    },
+    {
+      "name": "Vivax TV",
+      "address": "vivax-tv",
+      "logo": "https://cdn.technettv.com/channel/22520/logo_256_1705938556.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/vivax-tv"
+    },
+    {
+      "name": "Nova TVI",
+      "address": "nova-tvi",
+      "logo": "https://cdn.technettv.com/channel/29121/logo_256_1730816503.jpg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/nova-tvi"
+    },
+    {
+      "name": "Sophia TV",
+      "address": "sophia_tv_pt",
+      "logo": "https://cdn.technettv.com/channel/17445/logo_256_1685691063.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/sophia_tv_pt"
+    },
+    {
+      "name": "Tv Kids Mais",
+      "address": "tv-kids-mais",
+      "logo": "https://cdn.technettv.com/channel/30997/logo_256.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-kids-mais"
+    },
+    {
+      "name": "Play TV Horse",
+      "address": "play-tv-horse",
+      "logo": "https://cdn.technettv.com/channel/31004/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/play-tv-horse"
+    },
+    {
+      "name": "Tv Folha do Campo",
+      "address": "tv-folha-do-campo",
+      "logo": "https://cdn.technettv.com/channel/31011/logo_256.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-folha-do-campo"
+    },
+    {
+      "name": "NZ TV",
+      "address": "nz-tv",
+      "logo": "https://cdn.technettv.com/channel/31032/logo_256.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/nz-tv"
+    },
+    {
+      "name": "TV Gazin",
+      "address": "tv-gazin",
+      "logo": "https://cdn.technettv.com/channel/31053/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-gazin"
+    },
+    {
+      "name": "BSTV",
+      "address": "bstv",
+      "logo": "https://cdn.technettv.com/channel/31228/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/bstv"
+    },
+    {
+      "name": "UMA TV",
+      "address": "uma-tv",
+      "logo": "https://cdn.technettv.com/channel/31242/logo_256.webp",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/uma-tv"
+    },
+    {
+      "name": "TV Nordeste",
+      "address": "tv-nordeste",
+      "logo": "https://cdn.technettv.com/channel/31249/logo_256.jpeg",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-nordeste"
+    },
+    {
+      "name": "TV Manancial",
+      "address": "tv-manancial",
+      "logo": "https://cdn.technettv.com/channel/32404/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-manancial"
+    },
+    {
+      "name": "MASPER TV",
+      "address": "masper-tv",
+      "logo": "https://cdn.technettv.com/channel/33139/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/masper-tv"
+    },
+    {
+      "name": "RS PLAY",
+      "address": "rs-play",
+      "logo": "https://cdn.technettv.com/channel/33167/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rs-play"
+    },
+    {
+      "name": "TV CIDADE 10",
+      "address": "tv-cidade-10",
+      "logo": "https://cdn.technettv.com/channel/12804/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/tv-cidade-10"
+    },
+    {
+      "name": "RECORD NEWS",
+      "address": "record-news",
+      "logo": "https://cdn.technettv.com/channel/16941/logo_256_1679646852.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/record-news"
+    },
+    {
+      "name": "NSPORTS",
+      "address": "nsports",
+      "logo": "https://cdn.technettv.com/channel/34532/logo_256.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/nsports"
+    },
+    {
+      "name": "JOVEM PAN",
+      "address": "jovem-pan",
+      "logo": "https://cdn.technettv.com/channel/27420/logo_256_1722534009.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/jovem-pan"
+    },
+    {
+      "name": "PLAYTV",
+      "address": "play-tv",
+      "logo": "https://cdn.technettv.com/channel/26783/logo_256_1718718373.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/play-tv"
+    },
+    {
+      "name": "REDE TV",
+      "address": "rede-tv",
+      "logo": "https://cdn.technettv.com/channel/26867/logo_256_1719411556.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/rede-tv"
+    },
+    {
+      "name": "RECORD",
+      "address": "record",
+      "logo": "https://cdn.technettv.com/channel/26860/logo_256_1719411404.png",
+      "category": "Geral",
+      "page_url": "https://brasilaovivo.tv/record"
+    }
+  ]
+}

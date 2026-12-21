@@ -17,7 +17,8 @@ Gera e mantém uma lista **M3U** otimizada para **SS IPTV** a partir do catálog
 
 | Arquivo | Descrição |
 |---------|-----------|
-| `data/brasilaovivo.m3u` | Lista principal (somente canais com stream validado ou em graça com URL anterior) |
+| `data/brasilaovivo.m3u` | Lista completa (catálogo brasilaovivo + streams públicos casados por nome) |
+| `data/brasilaovivo_verified.m3u` | Somente streams que passaram no check ao vivo |
 | `data/brasilaovivo_with_inactive.m3u` | Inclui entradas ainda no período de graça |
 | `data/channels_state.json` | Estado persistente (histórico de inatividade) |
 

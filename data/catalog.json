@@ -1,6 +1,6 @@
 {
   "source": "https://brasilaovivo.tv/",
-  "updated_at": "2026-12-22T00:08:30Z",
+  "updated_at": "2026-12-22T13:37:15Z",
   "count": 127,
   "channels": [
     {
@@ -602,7 +602,7 @@
       "name": "TV Cidade Brasil",
       "address": "tv-cidade-brasil",
       "logo": "https://cdn.technettv.com/channel/29303/logo_256_1731943025.png",
-      "category": "General",
+      "category": "Entertainment",
       "page_url": "https://brasilaovivo.tv/tv-cidade-brasil"
     },
     {
@@ -665,7 +665,7 @@
       "name": "TV COM",
       "address": "tv-com",
       "logo": "https://cdn.technettv.com/channel/23283/logo_256_1709130413.png",
-      "category": "Series",
+      "category": "General",
       "page_url": "https://brasilaovivo.tv/tv-com"
     },
     {
@@ -693,7 +693,7 @@
       "name": "TELA BRASIL TV",
       "address": "tela-brasil-tv",
       "logo": "https://cdn.technettv.com/channel/26545/logo_256_1717513213.jpg",
-      "category": "General",
+      "category": "Entertainment",
       "page_url": "https://brasilaovivo.tv/tela-brasil-tv"
     },
     {
@@ -777,7 +777,7 @@
       "name": "Play TV Horse",
       "address": "play-tv-horse",
       "logo": "https://cdn.technettv.com/channel/31004/logo_256.png",
-      "category": "Geral",
+      "category": "Undefined",
       "page_url": "https://brasilaovivo.tv/play-tv-horse"
     },
     {

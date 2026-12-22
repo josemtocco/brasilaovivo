@@ -22,6 +22,10 @@ https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="RS TV" tvg-logo="https://cdn.technettv.com/channel/29268/logo_256_1731613016.png" group-title="Entertainment",RS TV
 https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
+#EXTINF:-1 tvg-name="TELA BRASIL TV" tvg-logo="https://cdn.technettv.com/channel/26545/logo_256_1717513213.jpg" group-title="Entertainment",TELA BRASIL TV
+http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
+#EXTINF:-1 tvg-name="TV Cidade Brasil" tvg-logo="https://cdn.technettv.com/channel/29303/logo_256_1731943025.png" group-title="Entertainment",TV Cidade Brasil
+http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 #EXTINF:-1 tvg-name="UMA TV" tvg-logo="https://cdn.technettv.com/channel/31242/logo_256.webp" group-title="Entertainment",UMA TV
 https://umatv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="VRT CHANNEL" tvg-logo="https://cdn.technettv.com/channel/13917/logo_256_1683872321.png" group-title="Entertainment",VRT CHANNEL
@@ -39,21 +43,19 @@ http://170.84.165.204/Record_HD/index.m3u8
 #EXTINF:-1 tvg-name="REDE BRASIL DE TELEVISÃO" tvg-logo="https://cdn.technettv.com/channel/11607/logo_256_1684137334.png" group-title="General",REDE BRASIL DE TELEVISÃO
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="REDE SDP TV" tvg-logo="https://cdn.technettv.com/channel/12776/logo_256.jpg" group-title="General",REDE SDP TV
-https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8
+http://170.83.16.50/REDE_TV/index.m3u8
 #EXTINF:-1 tvg-name="REDE SPTV" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/12454/thumb_image_2021-12-27_17-57-24.png" group-title="General",REDE SPTV
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 #EXTINF:-1 tvg-name="REDE TV" tvg-logo="https://cdn.technettv.com/channel/26867/logo_256_1719411556.png" group-title="General",REDE TV
-https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8
+http://170.83.16.50/REDE_TV/index.m3u8
 #EXTINF:-1 tvg-name="REDE TV MAIS" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/13756/thumb_REDE_TV_MAIS.png" group-title="General",REDE TV MAIS
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 #EXTINF:-1 tvg-name="SUPREME MASTER TV" tvg-logo="https://cdn.technettv.com/channel/14134/logo_256_1684135460.png" group-title="General",SUPREME MASTER TV
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="TELA BRASIL TV" tvg-logo="https://cdn.technettv.com/channel/26545/logo_256_1717513213.jpg" group-title="General",TELA BRASIL TV
-https://play.mbcbrasil.tv.br/playlist.m3u8
 #EXTINF:-1 tvg-name="TV CATVE" tvg-logo="https://cdn.technettv.com/channel/13245/logo_256_1684133792.png" group-title="General",TV CATVE
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Cidade Brasil" tvg-logo="https://cdn.technettv.com/channel/29303/logo_256_1731943025.png" group-title="General",TV Cidade Brasil
-https://play.mbcbrasil.tv.br/playlist.m3u8
+#EXTINF:-1 tvg-name="TV COM" tvg-logo="https://cdn.technettv.com/channel/23283/logo_256_1709130413.png" group-title="General",TV COM
+https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-name="TV LITORAL RN" tvg-logo="https://cdn.technettv.com/channel/28757/logo_256_1731005149.png" group-title="General",TV LITORAL RN
 https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8
 #EXTINF:-1 tvg-name="TV PORTAL FALA LITORAL" tvg-logo="https://cdn.technettv.com/channel/13805/logo_256_1683892110.png" group-title="General",TV PORTAL FALA LITORAL
@@ -62,8 +64,6 @@ https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
 #EXTINF:-1 tvg-name="KURIAKOS CINE" tvg-logo="https://cdn.technettv.com/channel/14589/logo_256_1684134363.png" group-title="Geral",KURIAKOS CINE
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Play TV Horse" tvg-logo="https://cdn.technettv.com/channel/31004/logo_256.png" group-title="Geral",Play TV Horse
-https://isaocorp.cloudecast.com/playtv/index.m3u8
 #EXTINF:-1 tvg-name="TV Clássicos" tvg-logo="https://assets-iptv2022.cdnvideo.ru/uploads/channel/13252/thumb__TV_Cla%CC%81ssicos_.png" group-title="Movies",TV Clássicos
 https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
 #EXTINF:-1 tvg-name="JOVEM PAN" tvg-logo="https://cdn.technettv.com/channel/27420/logo_256_1722534009.png" group-title="News",JOVEM PAN
@@ -80,16 +80,16 @@ https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TV MANÁ BRASIL" tvg-logo="https://cdn.technettv.com/channel/13854/logo_256_1683889957.png" group-title="Religious",TV MANÁ BRASIL
 https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TV COM" tvg-logo="https://cdn.technettv.com/channel/23283/logo_256_1709130413.png" group-title="Series",TV COM
-https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8
 #EXTINF:-1 tvg-name="KANUCA TV BRASIL" tvg-logo="https://cdn.technettv.com/channel/27861/logo_256_1724416089.png" group-title="Undefined",KANUCA TV BRASIL
 http://45.177.114.115/TV_BRASIL/index.m3u8
+#EXTINF:-1 tvg-name="Play TV Horse" tvg-logo="https://cdn.technettv.com/channel/31004/logo_256.png" group-title="Undefined",Play TV Horse
+http://45.177.114.115/PLAY_TV/index.m3u8
 #EXTINF:-1 tvg-name="Rede Família" tvg-logo="https://cdn.technettv.com/channel/11348/logo_256_1684137425.png" group-title="Undefined",Rede Família
 http://186.219.52.187/rede_familia/index.m3u8
 #EXTINF:-1 tvg-name="Rede UTV Brasil" tvg-logo="https://cdn.technettv.com/channel/12050/logo_256_1684138552.png" group-title="Undefined",Rede UTV Brasil
 http://45.177.114.115/TV_BRASIL/index.m3u8
 #EXTINF:-1 tvg-name="TV CIDADE 10" tvg-logo="https://cdn.technettv.com/channel/12804/logo_256.png" group-title="Undefined",TV CIDADE 10
-https://video01.kshost.com.br:4443/inside2133/inside2133/playlist.m3u8
+https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
 #EXTINF:-1 tvg-name="TV Cultural HD" tvg-logo="https://cdn.technettv.com/channel/29912/logo_256.png" group-title="Undefined",TV Cultural HD
 http://45.177.114.115/TV_CULTURA/index.m3u8
 #EXTINF:-1 tvg-name="TV CULTURAL HD" tvg-logo="https://cdn.technettv.com/channel/30052/logo_256.png" group-title="Undefined",TV CULTURAL HD
@@ -99,4 +99,4 @@ https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
 #EXTINF:-1 tvg-name="TV SOL" tvg-logo="https://cdn.technettv.com/channel/12059/logo_256_1683877015.png" group-title="Undefined",TV SOL
 http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8
 #EXTINF:-1 tvg-name="TV VIDA NOVA" tvg-logo="https://cdn.technettv.com/channel/13749/logo_256_1683876721.png" group-title="Undefined",TV VIDA NOVA
-http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
+http://170.83.16.50/CANCAO_NOVA/index.m3u8

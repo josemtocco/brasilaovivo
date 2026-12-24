@@ -1,6 +1,6 @@
 {
   "source": "https://brasilaovivo.tv/",
-  "updated_at": "2026-12-24T13:24:12Z",
+  "updated_at": "2026-12-24T22:33:37Z",
   "count": 127,
   "channels": [
     {
@@ -21,7 +21,7 @@
       "name": "RETRÔ CARTOON",
       "address": "retro_cartoon",
       "logo": "https://cdn.technettv.com/channel/14295/logo_256_1684138541.png",
-      "category": "Classic",
+      "category": "Geral",
       "page_url": "https://brasilaovivo.tv/retro_cartoon"
     },
     {
@@ -546,7 +546,7 @@
       "name": "TV SOL",
       "address": "tv_sol",
       "logo": "https://cdn.technettv.com/channel/12059/logo_256_1683877015.png",
-      "category": "Undefined",
+      "category": "Geral",
       "page_url": "https://brasilaovivo.tv/tv_sol"
     },
     {
@@ -728,7 +728,7 @@
       "name": "TV LITORAL RN",
       "address": "tv-litoral-rn",
       "logo": "https://cdn.technettv.com/channel/28757/logo_256_1731005149.png",
-      "category": "General",
+      "category": "Geral",
       "page_url": "https://brasilaovivo.tv/tv-litoral-rn"
     },
     {
@@ -784,7 +784,7 @@
       "name": "Tv Folha do Campo",
       "address": "tv-folha-do-campo",
       "logo": "https://cdn.technettv.com/channel/31011/logo_256.jpeg",
-      "category": "News",
+      "category": "Geral",
       "page_url": "https://brasilaovivo.tv/tv-folha-do-campo"
     },
     {

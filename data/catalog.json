@@ -1,7 +1,7 @@
 {
   "source": "https://brasilaovivo.tv/",
-  "updated_at": "2027-01-01T05:42:42Z",
-  "count": 127,
+  "updated_at": "2027-01-01T14:38:03Z",
+  "count": 125,
   "channels": [
     {
       "name": "TV SERRANA",
@@ -333,13 +333,6 @@
       "page_url": "https://brasilaovivo.tv/tv_vida_nova"
     },
     {
-      "name": "REDE SIM",
-      "address": "rede_sim",
-      "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/11656/thumb_redesim.jpeg",
-      "category": "Geral",
-      "page_url": "https://brasilaovivo.tv/rede_sim"
-    },
-    {
       "name": "TV Life América",
       "address": "nova_tv_matopiba",
       "logo": "https://cdn.technettv.com/channel/11705/logo_256.jpeg",
@@ -625,13 +618,6 @@
       "logo": "https://cdn.technettv.com/channel/30073/logo_256.png",
       "category": "Geral",
       "page_url": "https://brasilaovivo.tv/tv-do-carro"
-    },
-    {
-      "name": "TV TUDO",
-      "address": "tv-tudo",
-      "logo": "https://cdn.technettv.com/channel/30080/logo_256.png",
-      "category": "Geral",
-      "page_url": "https://brasilaovivo.tv/tv-tudo"
     },
     {
       "name": "TV História",

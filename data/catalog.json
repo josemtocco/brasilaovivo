@@ -1,6 +1,6 @@
 {
   "source": "https://brasilaovivo.tv/",
-  "updated_at": "2027-01-01T23:19:30Z",
+  "updated_at": "2027-01-02T05:07:59Z",
   "count": 125,
   "channels": [
     {
@@ -294,7 +294,7 @@
       "name": "VRT CHANNEL",
       "address": "vrt_channel",
       "logo": "https://cdn.technettv.com/channel/13917/logo_256_1683872321.png",
-      "category": "Entertainment",
+      "category": "Geral",
       "page_url": "https://brasilaovivo.tv/vrt_channel"
     },
     {
@@ -448,7 +448,7 @@
       "name": "W1 Web TV",
       "address": "w1_web_tv",
       "logo": "https://assets-iptv2022.cdnvideo.ru/uploads/channel/15296/thumb_W1_Web_TV.jpeg",
-      "category": "General",
+      "category": "Geral",
       "page_url": "https://brasilaovivo.tv/w1_web_tv"
     },
     {
@@ -567,7 +567,7 @@
       "name": "Geekdot",
       "address": "geekdot",
       "logo": "https://cdn.technettv.com/channel/24746/logo_256_1713194298.png",
-      "category": "Animation",
+      "category": "Geral",
       "page_url": "https://brasilaovivo.tv/geekdot"
     },
     {
@@ -595,7 +595,7 @@
       "name": "TV Cidade Brasil",
       "address": "tv-cidade-brasil",
       "logo": "https://cdn.technettv.com/channel/29303/logo_256_1731943025.png",
-      "category": "General",
+      "category": "Undefined",
       "page_url": "https://brasilaovivo.tv/tv-cidade-brasil"
     },
     {
@@ -637,7 +637,7 @@
       "name": "Canal Ricos",
       "address": "canal-ricos",
       "logo": "https://cdn.technettv.com/channel/23640/logo_256_1710314592.png",
-      "category": "General",
+      "category": "Geral",
       "page_url": "https://brasilaovivo.tv/canal-ricos"
     },
     {
@@ -679,7 +679,7 @@
       "name": "TELA BRASIL TV",
       "address": "tela-brasil-tv",
       "logo": "https://cdn.technettv.com/channel/26545/logo_256_1717513213.jpg",
-      "category": "General",
+      "category": "Undefined",
       "page_url": "https://brasilaovivo.tv/tela-brasil-tv"
     },
     {
@@ -763,7 +763,7 @@
       "name": "Play TV Horse",
       "address": "play-tv-horse",
       "logo": "https://cdn.technettv.com/channel/31004/logo_256.png",
-      "category": "Geral",
+      "category": "Undefined",
       "page_url": "https://brasilaovivo.tv/play-tv-horse"
     },
     {

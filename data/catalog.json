@@ -1,7 +1,7 @@
 {
   "source": "https://brasilaovivo.tv/",
-  "updated_at": "2027-01-02T05:07:59Z",
-  "count": 125,
+  "updated_at": "2027-01-02T13:10:27Z",
+  "count": 124,
   "channels": [
     {
       "name": "TV SERRANA",
@@ -611,13 +611,6 @@
       "logo": "https://cdn.technettv.com/channel/30052/logo_256.png",
       "category": "Undefined",
       "page_url": "https://brasilaovivo.tv/tv-cultural-hd"
-    },
-    {
-      "name": "TV DO CARRO",
-      "address": "tv-do-carro",
-      "logo": "https://cdn.technettv.com/channel/30073/logo_256.png",
-      "category": "Geral",
-      "page_url": "https://brasilaovivo.tv/tv-do-carro"
     },
     {
       "name": "TV História",
